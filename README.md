@@ -1,16 +1,38 @@
-## Hi there 👋
+Hi, I'm Midhun C C 👋
 
-<!--
-**midhuncc/midhuncc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Data Science Student | Entrepreneur | Technology Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently pursuing B.Tech in Artificial Intelligence and Data Science at APJ Abdul Kalam Technological University (KTU), Kerala.
+
+I'm passionate about technology, entrepreneurship, innovation, and building practical solutions.
+
+🚀 About Me
+
+- 🎓 B.Tech AI & Data Science Student
+- 💡 Interested in Entrepreneurship and Business Development
+- 💻 Learning Python, Machine Learning and Data Science
+- 🤝 Experience in Educational Consultancy and Student Counselling
+- 🌱 Exploring AI-powered solutions and technology-driven ideas
+- 🏆 Interested in Leadership, Quality and Operations
+
+🛠️ Areas of Interest
+
+- Artificial Intelligence
+- Data Science
+- Python Programming
+- Machine Learning
+- Entrepreneurship
+- Business Development
+
+🌐 Connect With Me
+
+- Portfolio: https://midhuncc.github.io/midhuncc-portfolio/
+- LinkedIn: https://www.linkedin.com/in/midhun-c-c/
+
+🎯 My Vision
+
+Learning continuously, building meaningful projects, exploring entrepreneurial opportunities, and using technology to create real-world impact.
+
+Thanks for visiting my profile! ⭐
